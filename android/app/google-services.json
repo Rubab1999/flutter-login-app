@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "611954400426",
+    "firebase_url": "https://feel-and-grow-default-rtdb.firebaseio.com",
+    "project_id": "feel-and-grow",
+    "storage_bucket": "feel-and-grow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611954400426:android:f812e1259b8016623244d3",
+        "android_client_info": {
+          "package_name": "com.technion.android.feel_and_grow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOFdwk6bLhApOZE8I1Zx6s1bXtGXEqSLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
